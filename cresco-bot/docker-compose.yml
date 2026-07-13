@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  cresco-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cresco_bot_prod
+    restart: always
+    volumes:
+      - ./src:/app/src
+      - ./config:/app/config
+      - ./logs:/app/logs
+    environment:
+      - ENV=production
+      - PYTHONUNBUFFERED=1
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

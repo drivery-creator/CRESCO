@@ -1,0 +1,13 @@
+# Conectividad con Exchanges (APIs oficiales de producción)
+python-binance==1.0.19
+coinbase-advanced-py==1.2.0
+websocket-client==1.8.0
+
+# Procesamiento Matemático y Cadenas de Markov
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Gestión de Entorno y Seguridad de Llaves API
+python-dotenv==1.0.1
+requests==2.32.3
